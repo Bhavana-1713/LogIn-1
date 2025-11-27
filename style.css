@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100vh;
+    overflow-y: hidden;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     font-family: "Poppins", sans-serif;
+     background: linear-gradient(22deg, #6db2f7, #ce7bf1);  
+}  
+     
+     /* Corner-to-corner gradient kavali ante, angle ni ila use cheyyali:
+
+Top-left → Bottom-right: 135deg
+
+Bottom-left → Top-right: 45deg
+
+Top-right → Bottom-left: 225deg
+
+Bottom-right → Top-left: 315deg */
+
+.main{
+    height: 500px;   /* ADD THIS */
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+form {
+    height: 500px;
+    width: 320px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    padding: 50px;
+    gap: 28px;
+    background-color: white;
+}
+
+h3{
+    font-size: 22px;
+    font-weight: 600;
+  text-align: center;
+}
+
+label{
+    font-size: 14px;
+}
+
+input{
+    padding: 12px;
+    border-radius: 6px;
+  background-color: rgba(239, 237, 237, 0.753);
+  border: 1px solid  rgba(239, 237, 237, 0.753);
+    color: black;
+    margin-top: -20px;
+}
+
+::placeholder{
+    color: rgb(162, 162, 162);
+}
+
+span{
+    font-size: 10px;
+    margin-top: -20px;
+    cursor: pointer;
+    transition: all 0.3sec ease;
+}
+
+a{
+     text-decoration: none;
+     color: black;
+}
+form>:nth-child(6):hover{
+  color: red;
+}
+
+button{
+    padding: 14px;
+    border-radius: 6px;
+    transition: all 0.3sec ease;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    background-color: rgba(239, 237, 237, 0.753);
+  border: 1px solid  rgba(88, 88, 88, 0.753);
+}
+
+button:active{
+    transform: scale(0.9);
+}
+
+form>:nth-child(8){
+    font-size: 14px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.icons{
+    display: flex;
+    gap: 8px;
+    font-size: 30px;
+    justify-content: center;
+}
+
+.icons>:nth-child(1){
+    color: blue;
+}
+
+.icons>:nth-child(2){
+    color: rgb(29, 161, 242);
+}
+
+.icons>:nth-child(3){
+  color: rgb(187, 70, 187);
+}
+
+p{
+    font-size: 14px;
+    text-align: center;
+}
+
+p span{
+     font-size: 15px;
+     transition: all 0.3sec ease;
+     cursor: pointer;
+}
+
+p span:active{
+    text-decoration: underline;
+     text-underline-offset: 3px;
+     color: red;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+
+
+
+
+
+@media(max-width:1024px){   /* i pad responsive*/
+     html, body {
+           height: 100vh;
+           overflow-y: hidden;
+   }
+   form {
+    height: 500px;
+    width: 400px;
+    padding: 90px;
+    gap: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 20px;
+}
+
+h3{
+    font-size: 36px;
+}
+
+label{
+    font-size: 18px;
+   
+}
+
+input{
+    padding: 18px;
+      margin-bottom: -10px;
+}
+
+::placeholder{
+    color: rgb(162, 162, 162);
+    font-size: 16px;
+}
+
+span{
+    font-size: 16px;  
+}
+
+button{
+    padding: 20px;
+    font-size: 21px;
+}
+
+.icons{
+    gap: 16px;
+    font-size: 40px;
+}
+
+p{
+    font-size: 16px;
+}
+
+p span{
+     font-size: 17px;
+
+}
+}
+
+
+@media(max-width:720px){
+     html, body {
+           height: 100vh;
+           overflow-y: hidden;
+   }
+   form {
+    height: 450px;
+    width: 280px;
+}
+}
+
+
+@media(max-width: 767px){       /* i phone responsive*/
+   form {
+    height: 450px;
+    width: 200px;
+    padding: 60px;
+    gap: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   
+}
+
+h3{
+    font-size: 30px;
+}
+
+label{
+    font-size: 16px;
+ 
+}
+
+input{
+    padding: 13px;
+      margin-bottom: -10px;
+}
+
+::placeholder{
+    color: rgb(162, 162, 162);
+    font-size: 14px;
+}
+
+span{
+    font-size: 14px;
+    margin-top: 0.1px;
+}
+
+button{
+    padding: 18px;
+    font-size: 18px;
+}
+
+.icons{
+    gap: 10px;
+    font-size: 30px;
+}
+
+p{
+    font-size: 14px;
+}
+
+p span{
+     font-size: 15px;
+
+}
+}
